@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H3ADROOM | Audio Production</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="container">
+  <header>
+    <div class="header-top">
+      <h1>20113262-PRODUCTION</h1>
+      <span id="live-clock" class="live-clock">Loading clock...</span>
+    </div>
+    <p id="tagline">
+      <span>H3ADROOM's Lair — Ableton Live 11 Suite &amp; Broadcast Mastering (-14 LUFS)</span>
+      <span class="badge pulse-badge">Audio Portfolio</span>
+    </p>
+  </header>
+
+  <div id="content">
+    <nav>
+      <ul>
+        <li><a href="index.html">1. Welcome (Home)</a></li>
+        <li><a href="collection.html">2. Media &amp; Tech Vault</a></li>
+        <li><a href="collection-handlebars.html">2b. Handlebars Vault</a></li>
+        <li><a href="about.html">3. About &amp; Creator</a></li>
+        <li><a href="audio.html" class="active">4. Audio Production</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h2>Audio Production Portfolio &amp; Radio Mashup</h2>
+
+      <section class="panel">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <h3 style="margin: 0;">Mastered Audio Deliverables</h3>
+          <span class="badge">44.1 kHz / 16-bit MP3</span>
+        </div>
+        <p style="margin: 0; font-size: 0.9rem;">Tracks were mixed and mastered in <strong>Ableton Live 11 Suite</strong> & <strong>FL STUDIO 26</strong></p>
+
+        <div class="audio-grid">
+          <article class="audio-card">
+            <div>
+              <div class="card-meta" style="margin-bottom: 0.35rem;">
+                <span class="badge">RADIO MASHUP</span>
+                <span>127 BPM</span>
+              </div>
+              <h3 style="margin-bottom: 0.3rem;">Final Radio Mashup</h3>
+              <p style="margin: 0; font-size: 0.85rem; color: #99b3c6;">The Chemical Brothers – <em>Go</em>, PinkPantheress – <em>Stateside</em> &amp; Bebe Rexha &amp; Faithless – <em>New Religion</em> with Street Mind Kit drums &amp; VIBE station IDs.</p>
+            </div>
+            <audio class="portfolio-audio" controls preload="metadata" data-track-title="Final Radio Mashup">
+              <source src="audio/MASHUP.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </article>
+
+          <article class="audio-card">
+            <div>
+              <div class="card-meta" style="margin-bottom: 0.35rem;">
+                <span class="badge">COMMERCIAL SPOT</span>
+                <span>BROADCAST MIX</span>
+              </div>
+              <h3 style="margin-bottom: 0.3rem;">SETU Arena Promo</h3>
+              <p style="margin: 0; font-size: 0.85rem; color: #99b3c6;">A true processing benchmark.</p>
+            </div>
+            <audio class="portfolio-audio" controls preload="metadata" data-track-title="SETU Arena Promo">
+              <source src="audio/ARENA.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </article>
+
+          <article class="audio-card">
+            <div>
+              <div class="card-meta" style="margin-bottom: 0.35rem;">
+                <span class="badge">RADIO AD</span>
+                <span>DIY TRACK + VO</span>
+              </div>
+              <h3 style="margin-bottom: 0.3rem;">Smarter Travel Spot</h3>
+              <p style="margin: 0; font-size: 0.85rem; color: #99b3c6;">Radio style commercial blending with my own music.</p>
+            </div>
+            <audio class="portfolio-audio" controls preload="metadata" data-track-title="Smarter Travel Spot">
+              <source src="audio/SMARTER_TRAVEL.mp3" type="audio/mpeg">
+              Your browser does not support the HTML5 audio element.
+            </audio>
+          </article>
+        </div>
+      </section>
+
+    <section class="panel">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <h3 style="margin: 0;">Section A: Radio Mashup Technical Breakdown (Parts 1–6)</h3>
+          <button type="button" id="toggle-notes-btn" class="btn btn-secondary">[-] Collapse Technical Write-Up (Parts 1–6)</button>
+        </div>
+
+        <div id="mashup-notes-container" class="breakdown-list">
+          <div class="part-block">
+            <h4>Part 1 — Warping &amp; Clip Creation (127 BPM Master Grid)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Selected three tracks — <em>Go</em> (~126 BPM), <em>Stateside</em> (~123 BPM), and <em>New Religion</em> (~128 BPM) — and manually warped each to a unified <strong>127 BPM</strong> using Ableton's <strong>Complex Pro</strong> algorithm to preserve vocal formants and transients. Downbeats (1.1.1) were aligned to the first kick drum, settings were saved to <code>.asd</code> analysis files, and nine 1-, 2-, and 4-bar loops were isolated in Session View (<em>Go - Middle Loop</em>, <em>Go - Bass Line</em>, <em>Go - Wet</em>, <em>Stateside - Guitar-stab</em>, <em>Stateside - Breakcore-ey</em>, <em>Stateside - Some Vocals</em>, <em>New Religion - Engaging</em>, <em>New Religion - Found Music</em>, and <em>New Religion - Funky</em>).</p>
+          </div>
+
+          <div class="part-block">
+            <h4>Part 2 — Beats &amp; Drums (Street Mind Kit)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Programmed three distinct 1-bar MIDI variations on the <code>DRUMS</code> track using Ableton's <strong>Street Mind Kit</strong>: <strong>Japan-smth</strong> (syncopated groove with <em>Shaker 011</em>, closed hi-hats, and electric piano stabs influenced by JDM car scene music), <strong>Funky</strong> (rolling percussion turnaround fill built around <em>Shaker 011</em> and closed hi-hats), and <strong>Marching</strong> (heavy EDM drop beat layering <em>Kick Distorted</em>, <em>Kick Heavy</em>, <em>Snare TRS</em>, <em>Snare Clap Days Off</em>, and dual hi-hat grooves). Alternating three bars of the main groove with the 1-bar <em>Funky</em> turnaround created a dynamic 4-bar phrase exported as an <code>.alc</code> Live Clip.</p>
+          </div>
+
+          <div class="part-block">
+            <h4>Part 3 — Mix A (Plain Arrangement &amp; Sidechain)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">In Arrangement View, lowered individual track faders to <strong>-4.0 dB</strong> for headroom and layered vocal hooks from <em>Stateside</em> and <em>New Religion</em> over rhythmic beds of <em>Go</em>. Grouped all three song tracks (<code>Ctrl + G</code>) into a unified <code>Songs</code> bus (0.0 dB) with Ableton's <strong>Compressor</strong> set to Sidechain from <code>DRUMS</code> for rhythmic pumping and kick clarity, saving the intermediate project as <code>20113262_DmytroIsaiev_MASHUP_PART3.als</code>.</p>
+          </div>
+
+          <div class="part-block">
+            <h4>Part 4 — Vox (Station Branding Voiceovers)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Placed all five supplied VIBE <code>.flac</code> voiceover files (<em>"Feel the vibe"</em>, <em>"The vibe"</em>, <em>"Sounds like this"</em>, <em>"And this middle"</em>, and <em>"And this final"</em>) on a dedicated <code>VOs</code> track to introduce the mashup and punctuate transitions between the three featured songs.</p>
+          </div>
+
+          <div class="part-block">
+            <h4>Part 5 — Audio Punctuators (FX)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Built custom transition punctuators on the <code>Fx</code> and <code>Samples</code> tracks using elements from Ableton's <strong>Street Mind Kit</strong> combined with <strong>Sweep Overdrive</strong> and <strong>Drum – Generic Sidechain EQ</strong>, giving the drums a "cloudy" yet "punchy" texture.</p>
+          </div>
+
+          <div class="part-block">
+            <h4>Part 6 — Mix B Final (With FX &amp; Automation)</h4>
+            <p style="margin: 0; font-size: 0.9rem;">Consolidated all song clips, drums, voiceovers, samples, and FX into <code>20113262_DmytroIsaiev_MASHUP_FINAL.als</code>. Track levels were balanced by ear so the drums punched clearly over the samples and VIBE station IDs sat cleanly on top without clipping, followed by <em>Collect All and Save</em> to bundle all audio and <code>.asd</code> files.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h3>Sample &amp; Asset Credits</h3>
+        <table id="events">
+          <thead>
+            <tr>
+              <th>Asset / Sample</th>
+              <th>Source / Creator</th>
+              <th>Details / Usage</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Intro Sweep FX (Sound ID: <code>387554</code>)</td>
+              <td><a href="https://freesound.org/people/Alastair_Pursloe/sounds/387554/" target="_blank" rel="noopener noreferrer" class="credits-link">Alastair_Pursloe (Freesound.org)</a></td>
+              <td>Intro transition sweep effect</td>
+            </tr>
+            <tr>
+              <td>Street Mind Kit</td>
+              <td>Ableton Live Built-In Library</td>
+              <td>Drum rack used exclusively for 4-bar beat variations &amp; FX punctuators</td>
+            </tr>
+            <tr>
+              <td>Female Vocal Samples (<code>L10 Demo Voc Reverb 1 &amp; 2</code>)</td>
+              <td>Ableton Live Built-In Library</td>
+              <td>Atmospheric vocal accents in the arrangement</td>
+            </tr>
+            <tr>
+              <td>Breakbeat Loops &amp; Cymbals</td>
+              <td>Ableton Live Built-In Library</td>
+              <td><em>Break Ahmir's Voodoo 119 bpm</em>, <em>Break Scatty 174 bpm</em> &amp; <em>Crash 909</em></td>
+            </tr>
+            <tr>
+              <td>VIBE Station Branding Voiceovers (<code>.flac</code>)</td>
+              <td>Course Supplied Broadcast Pack</td>
+              <td>5 radio ID drops placed on the <code>VOs</code> track</td>
+            </tr>
+            <tr>
+              <td>Mashup Source Stems</td>
+              <td>The Chemical Brothers / PinkPantheress / Bebe Rexha &amp; Faithless</td>
+              <td>Warped to 127 BPM (Complex Pro) for educational radio mashup</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Dmytro Isaiev (H3ADROOM) — Student ID: 20113262</span>
+    <span>HTML5 Audio, CSS Flexbox &amp; Ableton Live 11 Suite</span>
+  </footer>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+</body>
+</html>

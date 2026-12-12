@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>H3ADROOM | Vault (Handlebar Version)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="container">
+  <header>
+    <div class="header-top">
+      <h1>20113262-PRODUCTION</h1>
+      <span id="live-clock" class="live-clock">Loading clock...</span>
+    </div>
+    <p id="tagline">
+      <span>H3ADROOM's Lair — Handlebars Data View</span>
+      <span class="badge pulse-badge">Handlebars.js</span>
+    </p>
+  </header>
+
+  <div id="content">
+    <nav>
+      <ul>
+        <li><a href="index.html">1. Welcome (Home)</a></li>
+        <li><a href="collection.html">2. Media &amp; Tech Vault</a></li>
+        <li><a href="collection-handlebars.html" class="active">2b. Handlebars Vault</a></li>
+        <li><a href="about.html">3. About &amp; Creator</a></li>
+        <li><a href="audio.html">4. Audio Production</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <h2>Media, Music &amp; Hardware Vault (Handlebars Template)</h2>
+
+      <section class="panel">
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem;">
+          <h3 style="margin: 0;">Filter &amp; Search Templated Collection</h3>
+          <button type="button" id="hb-reset-btn" class="btn btn-secondary">Reset Default Data</button>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="hb-search-input">Search Title, Creator, or Tag</label>
+            <input type="text" id="hb-search-input" placeholder="Type to filter via Handlebars...">
+          </div>
+
+          <div class="form-group">
+            <label for="hb-category-filter">Category</label>
+            <select id="hb-category-filter">
+              <option value="ALL">All Categories</option>
+              <option value="Music">Music</option>
+              <option value="Movie">Movie</option>
+              <option value="Hardware Mod">Hardware Mod</option>
+              <option value="IRL">IRL</option>
+            </select>
+          </div>
+        </div>
+        <div id="hb-stats" class="stats-bar"></div>
+      </section>
+
+      <section id="handlebars-output" class="cards-container"></section>
+    </main>
+  </div>
+
+  <footer>
+    <span>&copy; 2026 Dmytro Isaiev (H3ADROOM) — Student ID: 20113262</span>
+    <span>Rendered with Handlebars.js Templating Engine</span>
+  </footer>
+</div>
+
+<script id="media-card-template" type="text/x-handlebars-template">
+  {{#if items.length}}
+    {{#each items}}
+      <article class="item-card" data-id="{{this.id}}">
+        <div class="card-top">
+          <img src="{{this.image}}" alt="{{this.title}}" class="card-thumb" onerror="this.src='images/tech/FIRST_DISASSEMBLY.jpg'">
+          <div class="card-info">
+            <h3>{{this.title}}</h3>
+            <div class="card-meta">
+              <span class="badge">{{uppercase this.category}}</span>
+              {{#if this.featured}}
+                <span class="badge badge-featured">FEATURED</span>
+              {{/if}}
+              <span>{{this.creator}} &bull; {{this.year}}</span>
+            </div>
+            <p style="margin: 0.3rem 0; font-size: 0.9rem;">{{this.description}}</p>
+            <div class="tags-list">
+              {{#each this.tags}}
+                <span class="tag-pill">#{{uppercase this}}</span>
+              {{/each}}
+            </div>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span style="color: #ffd700;">Rating: {{stars this.rating}} ({{this.rating}}/5)</span>
+          <button type="button" class="btn btn-danger hb-delete-btn" data-id="{{this.id}}">Delete</button>
+        </div>
+      </article>
+    {{/each}}
+  {{else}}
+    <div class="panel" style="width: 100%;">
+      <p>No items match your current filter in the Handlebars view.</p>
+    </div>
+  {{/if}}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/handlebars@4.7.8/dist/handlebars.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/collection-handlebars.js"></script>
+</body>
+</html>
